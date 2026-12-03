@@ -35,7 +35,7 @@ I have worked on:
 - MVP
 
 ### 🔥 Backend & Services
-- Firebase (Authentication, Push Notifications)
+- Firebase (Authentication, Push Notifications, Remote Config)
 - REST API Integration
 - JSON Parsing
 
